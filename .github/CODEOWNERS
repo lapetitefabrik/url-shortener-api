@@ -1,0 +1,9 @@
+# Code Owners for URL Shortener API
+# https://docs.github.com/en/repositories/managing-your-repositorys-customization-settings/about-code-owners
+
+# Default: All files are owned by the repository maintainers
+* @lapetitefabrik
+
+# Specific paths can be assigned to different owners
+# /docs/ @team-docs
+# /app/ @team-backend
